@@ -1,0 +1,33 @@
+{
+  "schema": "rematch-local-benchmark-v1",
+  "createdAt": "2026-12-02T05:32:54.570Z",
+  "sources": {
+    "server/planner.ts": "688d4977aecc99b10625e8dc4822d03fba27e4e1b03b362d66c32a131858e482",
+    "server/policy.ts": "a6b9162c825c19a88d74efbf7e093dd0f8584df4edc93ea3e6f3a181c75bc9b2",
+    "server/skeptic.ts": "b1981a8b8cbe047c752eda9f289251cfd4d6dd8acb1ab49a42420de31e3ce698",
+    "server/engine.ts": "c3527c773336b5887d751f092697a10c4cacbd85c0fc432f9261929203af42d0",
+    "server/teams.ts": "145ac6552acc81b4f3dbac709f04a2281d0f09bf378101433ba1946b072ca325",
+    "server/catalog.ts": "d04ee5a029a7b8d6cc907141d6cc49b3a1b93c78ac1d5487afc47287c10ca8a6",
+    "shared/types.ts": "e19420379b17249f182466d352643c356ad611e46b73b0e566ea61128900a91a",
+    "package-lock.json": "2bde036ae1313b5049b522df7ede034a97edd47162175c60ca12fb9fe4cbb2cf",
+    "scripts/benchmark.ts": "bd69e1aba6efbc7c07a5b591c56364ed927d780d0d8f8a7895f2bbd52b4b12e8"
+  },
+  "seeds": [
+    1729,
+    2741,
+    3907
+  ],
+  "teams": [
+    "kanto",
+    "electric"
+  ],
+  "opponents": [
+    "tactician",
+    "aggressor",
+    "wildcard"
+  ],
+  "maxTurns": 80,
+  "comparison": "Local heuristic versus local damage planner; memory off, standard power, identical initial battle seeds and teams",
+  "successThresholdPercentagePoints": 5,
+  "reporting": "All pairs, per-matchup outcomes and wall time. No held-out or statistical-significance claim: seeds within a matchup are not independent task families."
+}

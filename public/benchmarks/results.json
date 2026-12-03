@@ -1,0 +1,356 @@
+{
+  "schema": "rematch-local-benchmark-v1",
+  "completedAt": "2026-12-02T05:32:55.747Z",
+  "protocolHash": "b1e9d11cb526388745b579ab5f2cfb5493b2e9f2ab76def5e72eab80e638a2ef",
+  "pairs": 18,
+  "baselineWins": 15,
+  "harnessWins": 15,
+  "winRateDifferencePercentagePoints": 0,
+  "meetsDeclaredThreshold": false,
+  "limitations": "All pairs, per-matchup outcomes and wall time. No held-out or statistical-significance claim: seeds within a matchup are not independent task families.",
+  "scope": "Local heuristic versus local damage planner; memory off, standard power, identical initial battle seeds and teams",
+  "rows": [
+    {
+      "team": "kanto",
+      "opponent": "tactician",
+      "seed": 1729,
+      "baseline": {
+        "result": "loss",
+        "turns": 9,
+        "decisions": 11,
+        "elapsedMs": 17,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "loss",
+        "turns": 11,
+        "decisions": 13,
+        "elapsedMs": 55,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "tactician",
+      "seed": 2741,
+      "baseline": {
+        "result": "loss",
+        "turns": 10,
+        "decisions": 12,
+        "elapsedMs": 5,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "loss",
+        "turns": 10,
+        "decisions": 12,
+        "elapsedMs": 29,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "tactician",
+      "seed": 3907,
+      "baseline": {
+        "result": "loss",
+        "turns": 7,
+        "decisions": 9,
+        "elapsedMs": 4,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "loss",
+        "turns": 9,
+        "decisions": 11,
+        "elapsedMs": 24,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "aggressor",
+      "seed": 1729,
+      "baseline": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 8,
+        "elapsedMs": 4,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 8,
+        "elapsedMs": 20,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "aggressor",
+      "seed": 2741,
+      "baseline": {
+        "result": "win",
+        "turns": 8,
+        "decisions": 9,
+        "elapsedMs": 7,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 9,
+        "decisions": 11,
+        "elapsedMs": 39,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "aggressor",
+      "seed": 3907,
+      "baseline": {
+        "result": "win",
+        "turns": 8,
+        "decisions": 10,
+        "elapsedMs": 6,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 9,
+        "decisions": 11,
+        "elapsedMs": 28,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "wildcard",
+      "seed": 1729,
+      "baseline": {
+        "result": "win",
+        "turns": 11,
+        "decisions": 13,
+        "elapsedMs": 7,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 10,
+        "decisions": 11,
+        "elapsedMs": 34,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "wildcard",
+      "seed": 2741,
+      "baseline": {
+        "result": "win",
+        "turns": 12,
+        "decisions": 13,
+        "elapsedMs": 6,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 11,
+        "decisions": 12,
+        "elapsedMs": 50,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "kanto",
+      "opponent": "wildcard",
+      "seed": 3907,
+      "baseline": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 7,
+        "elapsedMs": 7,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 7,
+        "elapsedMs": 25,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "tactician",
+      "seed": 1729,
+      "baseline": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 7,
+        "elapsedMs": 3,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 9,
+        "elapsedMs": 23,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "tactician",
+      "seed": 2741,
+      "baseline": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 7,
+        "elapsedMs": 4,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 9,
+        "elapsedMs": 22,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "tactician",
+      "seed": 3907,
+      "baseline": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 8,
+        "elapsedMs": 4,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 8,
+        "decisions": 10,
+        "elapsedMs": 26,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "aggressor",
+      "seed": 1729,
+      "baseline": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 7,
+        "elapsedMs": 5,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 6,
+        "elapsedMs": 22,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "aggressor",
+      "seed": 2741,
+      "baseline": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 7,
+        "elapsedMs": 3,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 7,
+        "elapsedMs": 24,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "aggressor",
+      "seed": 3907,
+      "baseline": {
+        "result": "win",
+        "turns": 5,
+        "decisions": 6,
+        "elapsedMs": 2,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 7,
+        "elapsedMs": 27,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "wildcard",
+      "seed": 1729,
+      "baseline": {
+        "result": "win",
+        "turns": 6,
+        "decisions": 8,
+        "elapsedMs": 5,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 8,
+        "decisions": 9,
+        "elapsedMs": 35,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "wildcard",
+      "seed": 2741,
+      "baseline": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 8,
+        "elapsedMs": 9,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 8,
+        "elapsedMs": 34,
+        "fallbacks": 0
+      }
+    },
+    {
+      "team": "electric",
+      "opponent": "wildcard",
+      "seed": 3907,
+      "baseline": {
+        "result": "win",
+        "turns": 8,
+        "decisions": 9,
+        "elapsedMs": 4,
+        "fallbacks": 0
+      },
+      "harness": {
+        "result": "win",
+        "turns": 7,
+        "decisions": 7,
+        "elapsedMs": 24,
+        "fallbacks": 0
+      }
+    }
+  ]
+}
